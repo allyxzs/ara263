@@ -1,0 +1,6 @@
+{
+  "nome": "Coletivo Luz da Rua",
+  "desafios": [{"tema": "Sombras do meio-dia", "participantes": 10, "entregas": 7, "prazo": "2026-12-31"}],
+  "albuns": [{"titulo": "Bairro em foco", "fotos": 40, "curadores": ["Lia Prado"]}],
+  "exposicao": {"local": "Biblioteca municipal", "obras": 20, "capacidade": 50}
+}
