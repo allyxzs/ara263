@@ -1,0 +1,4 @@
+* text=auto
+*.go linguist-language=Go
+tools/** linguist-vendored
+assets/** linguist-vendored
